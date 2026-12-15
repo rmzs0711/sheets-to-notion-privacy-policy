@@ -1,178 +1,128 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>rmzs0711.dev - Tools & Projects</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
-            min-height: 100vh;
-        }
-
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 40px 20px;
-        }
-
-        header {
-            text-align: center;
-            padding: 60px 20px;
-            color: white;
-        }
-
-        h1 {
-            font-size: 2.5rem;
-            margin-bottom: 16px;
-            font-weight: 700;
-        }
-
-        .tagline {
-            font-size: 1.25rem;
-            opacity: 0.8;
-            margin-bottom: 30px;
-        }
-
-        .projects {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 24px;
-            padding: 20px;
-        }
-
-        .project-card {
-            background: white;
-            border-radius: 12px;
-            padding: 28px;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
-            transition: transform 0.2s, box-shadow 0.2s;
-        }
-
-        .project-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
-        }
-
-        .project-icon {
-            font-size: 2.5rem;
-            margin-bottom: 16px;
-        }
-
-        .project-card h2 {
-            font-size: 1.4rem;
-            margin-bottom: 12px;
-            color: #1a1a1a;
-        }
-
-        .project-card p {
-            color: #666;
-            font-size: 0.95rem;
-            margin-bottom: 20px;
-        }
-
-        .project-links {
-            display: flex;
-            gap: 12px;
-            flex-wrap: wrap;
-        }
-
-        .project-link {
-            display: inline-block;
-            padding: 8px 16px;
-            border-radius: 6px;
-            text-decoration: none;
-            font-weight: 500;
-            font-size: 0.9rem;
-            transition: background 0.2s;
-        }
-
-        .project-link.primary {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-        }
-
-        .project-link.primary:hover {
-            opacity: 0.9;
-        }
-
-        .project-link.secondary {
-            background: #f0f0f0;
-            color: #333;
-        }
-
-        .project-link.secondary:hover {
-            background: #e0e0e0;
-        }
-
-        .badge {
-            display: inline-block;
-            padding: 4px 10px;
-            border-radius: 20px;
-            font-size: 0.75rem;
-            font-weight: 600;
-            margin-bottom: 12px;
-        }
-
-        .badge.addon {
-            background: #e8f5e9;
-            color: #2e7d32;
-        }
-
-        .badge.extension {
-            background: #e3f2fd;
-            color: #1565c0;
-        }
-
-        footer {
-            text-align: center;
-            padding: 40px 20px;
-            color: white;
-            opacity: 0.7;
-        }
-
-        footer a {
-            color: white;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffda00">
+  <title>Ramazan Dzhekshembaev — Software Engineer at JetBrains</title>
+  <meta name="description" content="I’m Ramazan, a software engineer in Munich. I build coding agents at JetBrains. Here’s my work on Air, Fleet, VibeLearn and IdeaLS.">
+  <link rel="canonical" href="https://rmzs0711.dev/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ramazan Dzhekshembaev">
+  <meta property="og:description" content="Software engineer at JetBrains in Munich. Projects, from code editors to coding agents.">
+  <meta property="og:url" content="https://rmzs0711.dev/">
+  <meta property="og:image" content="https://rmzs0711.dev/assets/poster.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ramazan Dzhekshembaev on a yellow paper poster">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/ramazan.webp" as="image">
+  <link rel="stylesheet" href="style.css">
 </head>
-
-<body>
-    <div class="container">
+<body id="top">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="out" viewBox="0 0 24 24">
+      <path d="M4 20 20 4M5 4h15v15" fill="none" stroke="currentColor" stroke-width="2.8"/>
+    </symbol>
+    <symbol id="up" viewBox="0 0 24 24">
+      <path d="M12 23V2M2 12 12 2l10 10" fill="none" stroke="currentColor" stroke-width="2.8"/>
+    </symbol>
+  </svg>
+  <a href="#about" class="skip">Skip to introduction</a>
+  <main>
+    <div class="cover">
+      <div class="poster">
         <header>
-            <h1>rmzs0711.dev</h1>
-            <p class="tagline">Tools & Projects</p>
+          <a href="#top" class="mark">rmzs0711.dev</a>
+          <nav aria-label="Main">
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="https://github.com/rmzs0711">GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
+            <a href="https://www.linkedin.com/in/ramazan-dzhekshembaev/">LinkedIn <svg aria-hidden="true"><use href="#out"/></svg></a>
+          </nav>
         </header>
-
-        <div class="projects">
-            <div class="project-card">
-                <div class="project-icon">📊</div>
-                <span class="badge addon">Google Sheets Add-on</span>
-                <h2>Sheet to Notion</h2>
-                <p>Export Google Sheets data to Notion as beautifully formatted tables. Works directly from within Google Sheets.</p>
-                <div class="project-links">
-                    <a href="/sheet-to-notion/" class="project-link primary">Learn More</a>
-                    <a href="/sheet-to-notion/privacy/" class="project-link secondary">Privacy Policy</a>
-                </div>
-            </div>
-
-            <!-- Add more projects here as needed -->
-        </div>
-
-        <footer>
-            <p>&copy; 2026 rmzs0711.dev</p>
-        </footer>
+        <h1>
+          <span class="first">Ramazan</span>
+          <span class="last strip">Dzhekshembaev</span>
+        </h1>
+        <img class="portrait" src="assets/ramazan.webp" width="1120" height="1182"
+             alt="A black-and-white cutout portrait of Ramazan" fetchpriority="high">
+        <p class="job">
+          <span class="role strip">Software engineer</span>
+          <span class="company strip">at JetBrains</span>
+        </p>
+        <p class="place">
+          <svg viewBox="0 0 32 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.6">
+            <path d="M29.5 15.1c0 9.1-13.4 22.1-13.4 22.1S2.4 24.2 2.4 15.1A13.4 13.4 0 0 1 16 2 13.1 13.1 0 0 1 29.5 15.1Z"/>
+            <circle cx="16" cy="15" r="4.7"/>
+          </svg>
+          Munich, Germany
+        </p>
+        <a class="jump" href="#projects">
+          My projects
+          <svg class="loop" viewBox="0 0 360 116" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M320 27C266 2 143-2 69 18 23 30-5 48 7 71c12 23 84 38 149 39 94 3 198-14 196-55C350 19 246 0 134 10 53 16 11 39 8 59" pathLength="1"/>
+            <path d="M328 36C285 15 176 6 104 15 31 24-4 49 10 72c17 30 136 49 243 29 63-12 113-36 77-59" pathLength="1"/>
+          </svg>
+          <svg class="swoop" viewBox="0 0 96 108" fill="none" aria-hidden="true">
+            <path d="M12 5C72 11 95 51 60 98M52 65l5 36c5-2 24-16 32-24" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
     </div>
-</body>
 
+    <div class="paper">
+      <section id="about" class="about wrap" aria-labelledby="intro">
+        <h2 id="intro">About me</h2>
+        <div>
+          <p>I used to help people jump from a function call to its definition. Now I build coding agents that have to make that jump themselves.</p>
+          <p>I work on Air at JetBrains in Munich. I’ve also built agents that design graphics and animate videos. I studied computer science in St. Petersburg and Bremen, and I speak English, Russian and Kyrgyz.</p>
+        </div>
+      </section>
+
+      <section id="projects" class="projects wrap" aria-labelledby="work">
+        <h2 id="work">Projects</h2>
+        <ul>
+          <li>
+            <a href="https://www.jetbrains.com/air/">
+              <h3>JetBrains Air</h3>
+              <p>I work on how coding agents read a project, use tools and run tasks in parallel. I also built parts of the system that lets you steer them from your phone.</p>
+              <svg aria-hidden="true"><use href="#out"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/posts/htpkyrgyzstan_diveintosiliconvalley-htp-tech-ugcPost-7305869893537525760-sp5C/">
+              <h3>VibeLearn</h3>
+              <p>I built VibeLearn to teach people how to code with AI agents. Under its original name, VibeCode, it placed in the top 10 at a Kyrgyz startup competition. I pitched it in San Francisco.</p>
+              <svg aria-hidden="true"><use href="#out"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.jetbrains.com/fleet/">
+              <h3>JetBrains Fleet</h3>
+              <p>I worked on Fleet’s code analysis engine for 15 languages. My job was to keep typing and navigation fast, even in 500 GB repositories.</p>
+              <svg aria-hidden="true"><use href="#out"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/SuduIDE/ideals">
+              <h3>IdeaLS</h3>
+              <p>During my internship at Huawei, I turned IntelliJ IDEA into a language server so people could use its code completion and refactoring tools in editors like Neovim and VS Code.</p>
+              <svg aria-hidden="true"><use href="#out"/></svg>
+            </a>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">
+      <a href="https://github.com/rmzs0711">GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
+      <a href="https://www.linkedin.com/in/ramazan-dzhekshembaev/">LinkedIn <svg aria-hidden="true"><use href="#out"/></svg></a>
+      <a href="#top">Back to top <svg aria-hidden="true"><use href="#up"/></svg></a>
+    </div>
+  </footer>
+</body>
 </html>
