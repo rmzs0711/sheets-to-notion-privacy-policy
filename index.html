@@ -19,7 +19,8 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/ramazan.webp?v=2" as="image">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
+  <script src="portfolio.js?v=1" defer></script>
 </head>
 <body id="top">
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -29,6 +30,32 @@
     <symbol id="up" viewBox="0 0 24 24">
       <path d="M12 23V2M2 12 12 2l10 10" fill="none" stroke="currentColor" stroke-width="2.8"/>
     </symbol>
+    <symbol id="video" viewBox="0 0 24 24">
+      <path fill="currentColor" fill-rule="evenodd" d="M12 4C1 4 1 4 1 12s0 8 11 8 11 0 11-8S23 4 12 4ZM10 8.5v7l6-3.5z"/>
+    </symbol>
+    <symbol id="article" viewBox="0 0 24 24">
+      <path stroke="currentColor" fill="none" stroke-width="2" d="M4 2.5h11L20 8v13.5H4zM14 3v6h6M7 13h10M7 17h7"/>
+    </symbol>
+    <symbol id="social" viewBox="0 0 24 24">
+      <path fill="currentColor" fill-rule="evenodd" d="M1.5 2H8l5.4 7.4L20 2h2.4l-7.9 8.9 8 11.1H16l-5.8-8L3 22H.6l8.5-9.5zm3.4 1.7L17 20.3h2.2L7 3.7z"/>
+    </symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24">
+      <path fill="currentColor" fill-rule="evenodd" d="M2 2h20v20H2zm3 7h3v10H5zm1.5-4.8a1.77 1.77 0 1 0 .01 3.54 1.77 1.77 0 0 0-.01-3.54ZM10 9v10h3v-5c0-3 3.5-3.4 3.5-.1V19h3v-6c0-5-5-5-6.5-2.7V9z"/>
+    </symbol>
+    <symbol id="pull" viewBox="0 0 24 24">
+      <g stroke="currentColor" fill="none" stroke-width="2"><circle cx="5" cy="5" r="2.6"/><circle cx="5" cy="19" r="2.6"/><circle cx="19" cy="19" r="2.6"/><path d="M5 8v8m14 0V9q0-4-4-4h-4m4-4-4 4 4 4"/></g>
+    </symbol>
+    <symbol id="repo" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="2" d="M4 19V5q0-3 3-3h13v15H7a2.5 2.5 0 0 0 0 5h13M9 6v7"/>
+    </symbol>
+    <symbol id="exchange" viewBox="0 0 58 30">
+      <path fill="none" stroke="currentColor" stroke-width="3.4" d="M1 9h53L45 1M57 21H4l9 8"/>
+    </symbol>
+    <defs>
+      <pattern id="hollow" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="6.7" stroke="#101010" stroke-width="1.8" fill="none"/></pattern>
+      <pattern id="filled" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="7.6" fill="#101010"/></pattern>
+    </defs>
+    <symbol id="hundred" viewBox="0 0 200 200"><rect width="200" height="200" fill="url(#hollow)"/></symbol>
   </svg>
   <a href="#about" class="skip">Skip to introduction</a>
   <main>
@@ -85,60 +112,161 @@
       <section id="experience" class="experience wrap" aria-labelledby="projects">
         <!-- Keep existing links to #projects working. -->
         <h2 id="projects">Experience</h2>
-        <ul>
-          <li>
-            <a href="https://www.jetbrains.com/air/" aria-labelledby="air">
-              <div class="position">
-                <h3 id="air">JetBrains Air</h3>
+
+        <details id="air">
+          <summary aria-labelledby="air-name" aria-describedby="air-intro">
+            <h3>
+              <span class="position">
+                <span id="air-name">JetBrains Air</span>
                 <span class="role-info">Software Engineer <span class="period">2024–present</span></span>
-              </div>
-              <div class="contribution">
-                <p>Air lets developers delegate tasks to several coding agents at once and review their changes in one place.</p>
-                <p>I designed the system that manages agent sessions across Air Teams and Air mobile. Developers can start a task in their IDE, then check its progress and guide the same agent from their phone.</p>
-              </div>
-              <svg aria-hidden="true"><use href="#out"/></svg>
+              </span>
+              <span class="intro" id="air-intro">I designed the system that coordinates coding agents for Air Teams and lets developers guide them from their phones.</span>
+              <span class="toggle" aria-hidden="true"></span>
+            </h3>
+          </summary>
+          <div class="story">
+            <a class="air-demo print" href="https://www.youtube.com/watch?v=cnQa6NJA3q0" aria-label="Watch the Air mobile walkthrough on YouTube by JetBrains">
+              <img class="sessions" src="assets/air-sessions.webp" loading="lazy" alt="Air mobile showing agent sessions that need attention" width="540" height="1135">
+              <img class="agents" src="assets/air-agents.webp" loading="lazy" alt="Choosing an agent on a phone" width="540" height="1135">
+              <span class="watch strip"><svg aria-hidden="true"><use href="#video"/></svg> Watch the walkthrough</span>
             </a>
-          </li>
-          <li>
-            <a href="https://www.linkedin.com/posts/htpkyrgyzstan_diveintosiliconvalley-htp-tech-ugcPost-7305869893537525760-sp5C/" aria-labelledby="vibelearn">
-              <div class="position">
-                <h3 id="vibelearn">VibeLearn</h3>
+            <div class="story-copy">
+              <h4>One session, two screens</h4>
+              <p>Air lets developers run several coding agents in parallel. When one stops to ask a question, a decision that takes seconds can hold up the whole task until you’re back at your desk.</p>
+              <p>I integrated coding agents into Air through the Agent Client Protocol and designed how Air manages their sessions. Your phone and IDE share the same session. You can review a command on your phone, approve it and let the agent continue in your IDE.</p>
+              <div class="sources">
+                <a href="https://www.youtube.com/watch?v=ynH76SA5yE0"><svg aria-hidden="true"><use href="#video"/></svg>Air Teams demo on YouTube<svg aria-hidden="true"><use href="#out"/></svg></a>
+                <a href="https://blog.jetbrains.com/air/2026/12/air-mobile-app/"><svg aria-hidden="true"><use href="#article"/></svg>How Air mobile works<svg aria-hidden="true"><use href="#out"/></svg></a>
+                <a href="https://x.com/getsome_air/status/2127728550975512716"><svg aria-hidden="true"><use href="#social"/></svg>Air’s launch thread on X<svg aria-hidden="true"><use href="#out"/></svg></a>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details id="vibelearn">
+          <summary aria-labelledby="vibe-name" aria-describedby="vibe-intro">
+            <h3>
+              <span class="position">
+                <span id="vibe-name">VibeLearn</span>
                 <span class="role-info">Education startup <span class="period">2025</span></span>
+              </span>
+              <span class="intro" id="vibe-intro">I built a platform for learning to prototype software with AI, then pitched it to investors in San Francisco.</span>
+              <span class="toggle" aria-hidden="true"></span>
+            </h3>
+          </summary>
+          <div class="story">
+            <figure class="lesson">
+              <div class="postcard">
+                <img src="assets/ala-archa.webp" alt="The mountain valley of Ala Archa in Kyrgyzstan" width="1250" height="790" loading="lazy">
+                <span class="travel-title" id="travel-title">Ala Archa</span>
               </div>
-              <div class="contribution">
-                <p>VibeLearn teaches people to build software prototypes with AI coding agents.</p>
-                <p>I developed the platform with support from JetBrains’ Innovation Hub. The project, then called VibeCode, placed in the top 10 out of 100 entries in Kyrgyzstan’s Dive into Silicon Valley competition. I went on to pitch it to investors in San Francisco.</p>
+              <div class="lesson-edit" hidden>
+                <label for="heading">Edit the heading</label>
+                <div class="markup">
+                  <code aria-hidden="true">&lt;h1&gt;</code>
+                  <input type="text" id="heading" value="Ala Archa" maxlength="20" autocomplete="off" spellcheck="false" aria-describedby="lesson-note">
+                  <code aria-hidden="true">&lt;/h1&gt;</code>
+                </div>
               </div>
-              <svg aria-hidden="true"><use href="#out"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.jetbrains.com/fleet/" aria-labelledby="fleet">
-              <div class="position">
-                <h3 id="fleet">JetBrains Fleet</h3>
+              <figcaption>Photo by <a href="https://commons.wikimedia.org/wiki/File:Ala_archa.JPG">Garthwillis</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>. Cropped and printed in halftone.</figcaption>
+            </figure>
+            <div class="story-copy">
+              <h4>A first website in one lesson</h4>
+              <p>A single prompt can get a beginner from a blank screen to a working website. But how do they know which part of the code to change next?</p>
+              <p id="lesson-note">I designed short lessons around working prototypes. In this example, a learner asks for a travel page about Kyrgyzstan, then edits the HTML heading and sees exactly what changes on the page.</p>
+              <p>JetBrains’ Innovation Hub supported the project. Under its original name, VibeCode, it placed in the top 10 of 100 entries in Kyrgyzstan’s Dive into Silicon Valley competition.</p>
+              <div class="sources">
+                <a href="https://www.linkedin.com/posts/htpkyrgyzstan_diveintosiliconvalley-htp-tech-ugcPost-7305869893537525760-sp5C/"><svg aria-hidden="true"><use href="#linkedin"/></svg>High-Tech Park’s winners on LinkedIn<svg aria-hidden="true"><use href="#out"/></svg></a>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details id="fleet">
+          <summary aria-labelledby="fleet-name" aria-describedby="fleet-intro">
+            <h3>
+              <span class="position">
+                <span id="fleet-name">JetBrains Fleet</span>
                 <span class="role-info">Software Engineer <span class="period">2023–2024</span></span>
+              </span>
+              <span class="intro" id="fleet-intro">I designed Fleet’s code analysis backend for 15 languages and cut its memory use in half.</span>
+              <span class="toggle" aria-hidden="true"></span>
+            </h3>
+          </summary>
+          <div class="story">
+            <figure class="performance print">
+              <figcaption>Requests completed within 200&nbsp;ms</figcaption>
+              <div class="comparison">
+                <div>
+                  <span>Before</span>
+                  <strong>70%</strong>
+                  <svg viewBox="0 0 200 200" aria-hidden="true"><use href="#hundred"/><rect width="200" height="140" fill="url(#filled)"/></svg>
+                </div>
+                <svg class="arrow" aria-hidden="true" viewBox="0 0 94 53"><path d="M5 39Q38 1 86 31M64 6l23 26-34 11" fill="none" stroke="currentColor" stroke-width="7"/></svg>
+                <div>
+                  <span>After</span>
+                  <strong>90%</strong>
+                  <svg viewBox="0 0 200 200" aria-hidden="true"><use href="#hundred"/><rect width="200" height="180" fill="url(#filled)"/></svg>
+                </div>
               </div>
-              <div class="contribution">
-                <p>Fleet was a code editor that could analyze large codebases locally or on a remote machine.</p>
-                <p>I designed the analysis backend for 15 languages and halved its memory use. After my changes, 90% of requests finished within 200 ms, up from 70%.</p>
+            </figure>
+            <div class="story-copy">
+              <h4>Faster answers in large codebases</h4>
+              <p>Fleet was a code editor that could run its analysis engine locally or on a remote machine. When a developer jumped to a definition, that engine had to find the right symbol across a project that could span hundreds of gigabytes.</p>
+              <p>I improved indexing and raised the share of requests completed within 200&nbsp;ms from 70% to 90%. I also trained a lightweight model for Python navigation. On projects it hadn’t seen before, it found the right target 95.8% of the time in under 20&nbsp;ms.</p>
+              <div class="sources">
+                <a href="https://blog.jetbrains.com/fleet/2022/01/fleet-below-deck-part-i-architecture-overview/"><svg aria-hidden="true"><use href="#article"/></svg>Inside Fleet’s architecture<svg aria-hidden="true"><use href="#out"/></svg></a>
+                <a href="https://blog.jetbrains.com/fleet/2022/08/fleet-below-deck-part-v-the-story-of-code-completion/"><svg aria-hidden="true"><use href="#article"/></svg>How Fleet handled code completion<svg aria-hidden="true"><use href="#out"/></svg></a>
+                <a href="https://x.com/JetBrains_Fleet/status/1826157777137357172"><svg aria-hidden="true"><use href="#social"/></svg>Smart Mode for single files on X<svg aria-hidden="true"><use href="#out"/></svg></a>
               </div>
-              <svg aria-hidden="true"><use href="#out"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://github.com/SuduIDE/ideals" aria-labelledby="ideals">
-              <div class="position">
-                <h3 id="ideals">IdeaLS</h3>
+            </div>
+          </div>
+        </details>
+
+        <details id="ideals">
+          <summary aria-labelledby="ideals-name" aria-describedby="ideals-intro">
+            <h3>
+              <span class="position">
+                <span id="ideals-name">IdeaLS</span>
                 <span class="role-info">Software Engineering Intern <span class="period">2022</span></span>
+              </span>
+              <span class="intro" id="ideals-intro">At Huawei Research Institute, I built a plugin that brought IntelliJ IDEA’s code completion to VS Code.</span>
+              <span class="toggle" aria-hidden="true"></span>
+            </h3>
+          </summary>
+          <div class="story">
+            <figure class="completion">
+              <div class="route" role="img" aria-label="VS Code sends a request through IdeaLS to IntelliJ IDEA. The completion returns along the same route.">
+                <span>VS Code</span>
+                <svg aria-hidden="true"><use href="#exchange"/></svg>
+                <span class="bridge strip">IdeaLS</span>
+                <svg aria-hidden="true"><use href="#exchange"/></svg>
+                <span>IntelliJ IDEA</span>
               </div>
-              <div class="contribution">
-                <p>IdeaLS is an open-source plugin that makes IntelliJ IDEA’s code analysis available to other editors through the Language Server Protocol.</p>
-                <p>In three months at Huawei Research Institute, I built a prototype that brought IntelliJ’s code completion and refactoring tools to VS Code. My pitch secured funding for further development.</p>
+              <div class="editor">
+                <div class="file">Test.java</div>
+                <pre aria-live="polite"><code><b>void</b> test() {
+    <span id="snippet"><b>for</b> (<b>int</b> <mark>i</mark> = 0; <mark>i</mark> &lt; 10; <mark>i</mark>++) {
+        <i></i>
+    }</span>
+}</code></pre>
+                <button type="button" id="complete" aria-controls="snippet" hidden>Expand fori</button>
               </div>
-              <svg aria-hidden="true"><use href="#out"/></svg>
-            </a>
-          </li>
-        </ul>
+              <figcaption>Example based on my IdeaLS test, with a loop limit of 10.</figcaption>
+            </figure>
+            <div class="story-copy">
+              <h4>What happens after you type <code>fori</code>?</h4>
+              <p>In IntelliJ IDEA, four letters can expand into a complete loop. I wanted developers to have the same shortcut in VS Code without rebuilding the language engine.</p>
+              <p>I built the completion handler for IdeaLS, an open-source plugin that translates Language Server Protocol requests into IntelliJ API calls. I added support for editable snippets so changing the loop variable updates every reference to it.</p>
+              <p>After three months, I presented the prototype and secured funding for further development.</p>
+              <div class="sources">
+                <a href="https://github.com/SuduIDE/ideals/pull/1"><svg aria-hidden="true"><use href="#pull"/></svg>My first code completion pull request<svg aria-hidden="true"><use href="#out"/></svg></a>
+                <a href="https://github.com/SuduIDE/ideals/pull/64"><svg aria-hidden="true"><use href="#pull"/></svg>Snippet support and tests<svg aria-hidden="true"><use href="#out"/></svg></a>
+                <a href="https://github.com/SuduIDE/ideals"><svg aria-hidden="true"><use href="#repo"/></svg>IdeaLS on GitHub<svg aria-hidden="true"><use href="#out"/></svg></a>
+              </div>
+            </div>
+          </div>
+        </details>
       </section>
     </div>
   </main>
