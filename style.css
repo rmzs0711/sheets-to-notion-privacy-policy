@@ -390,8 +390,10 @@ summary::-webkit-details-marker { display: none; }
 @supports (interpolate-size: allow-keywords) {
   .experience details::details-content {
     interpolate-size: allow-keywords;
-    overflow: clip;
+    overflow: visible clip;
     block-size: 0;
+  }
+  .experience details[data-unfold]::details-content {
     transition: block-size .28s var(--ease), content-visibility .28s allow-discrete;
   }
   .experience details[open]::details-content { block-size: auto; }
@@ -704,7 +706,7 @@ footer a:last-child { margin-left: auto; color: var(--gold); }
 }
 @media (prefers-reduced-motion: reduce) {
   :root { scroll-behavior: auto; }
-  .experience details::details-content { transition: none; }
+  .experience details[data-unfold]::details-content { transition: none; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 

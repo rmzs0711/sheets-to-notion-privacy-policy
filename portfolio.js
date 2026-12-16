@@ -3,7 +3,11 @@ const stories = document.querySelectorAll('.experience details');
 
 function openFromLink() {
   const target = document.getElementById(location.hash.slice(1));
-  if (target?.matches('.experience details')) target.open = true;
+  if (!target?.matches('.experience details')) return;
+  // A shared link needs the full height before the browser positions the page.
+  target.removeAttribute('data-unfold');
+  target.open = true;
+  target.scrollIntoView({ behavior: 'instant', block: 'start' });
 }
 
 openFromLink();
@@ -13,6 +17,7 @@ for (const story of stories) {
   const summary = story.querySelector('summary');
   summary.addEventListener('click', () => {
     // Native activation (including Enter and Space) follows the click event.
+    story.setAttribute('data-unfold', '');
     const hash = '#' + story.id;
     if (story.open) {
       if (location.hash === hash) history.replaceState(null, '', '#experience');
