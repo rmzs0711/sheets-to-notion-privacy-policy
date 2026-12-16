@@ -271,7 +271,7 @@ h1, .job, .place { line-height: 1; }
   background: url("assets/tear.webp") center / 100% 100%;
 }
 .wrap { width: min(89%, 1500px); margin-inline: auto; }
-section { scroll-margin-top: 2rem; }
+section, #projects { scroll-margin-top: 2rem; }
 .about {
   display: grid;
   grid-template-columns: 32% 1fr;
@@ -295,7 +295,7 @@ h2 {
   line-height: 1.18;
   letter-spacing: -.036em;
 }
-.about p + p, .projects p {
+.about p + p, .experience p {
   font-size: clamp(1.08rem,1.45vw,1.5rem);
   line-height: 1.46;
   letter-spacing: -.012em;
@@ -303,31 +303,48 @@ h2 {
   text-wrap: pretty;
 }
 .about p + p { margin-top: 1.15em; }
-.projects { padding-bottom: clamp(4rem,7vw,8rem); }
-.projects ul { padding: 0; margin-top: clamp(1.5rem,3vw,3rem); list-style: none; }
-.projects li { border-top: 2px solid; }
-.projects li:last-child { border-bottom: 2px solid; }
-.projects a {
+.experience { padding-bottom: clamp(4rem,7vw,8rem); }
+.experience ul { padding: 0; margin-top: clamp(1.5rem,3vw,3rem); list-style: none; }
+.experience li { border-top: 2px solid; }
+.experience li:last-child { border-bottom: 2px solid; }
+.experience a {
   position: relative;
   display: grid;
   grid-template-columns: 32% 1fr 10%;
-  align-items: center;
-  padding-block: clamp(1.5rem,3.3vw,3.75rem);
+  align-items: start;
+  padding-block: clamp(1.75rem,3.3vw,3.75rem);
   isolation: isolate;
 }
-.projects h3 {
+.position { padding-right: 1.3rem; }
+.role-info {
+  display: block;
+  margin-top: .4em;
+  font-size: clamp(1rem,1.22vw,1.3rem);
+  font-weight: 650;
+  line-height: 1.35;
+  color: #443e33;
+  text-wrap: pretty;
+}
+.period { white-space: nowrap; }
+.period::before { content: "· "; }
+@media (max-width: 360px), (min-width: 681px) and (max-width: 1020px) {
+  .period { display: block; }
+  .period::before { content: none; }
+}
+.contribution p + p { margin-top: .7em; }
+.experience h3 {
   font-size: clamp(1.7rem,3.15vw,3.7rem);
   font-weight: 870;
   line-height: 1.1;
   letter-spacing: -.04em;
 }
-.projects svg {
+.experience svg {
   justify-self: end;
   width: clamp(1.75rem,3.1vw,3.5rem);
   aspect-ratio: 1;
   transition: transform .25s var(--ease);
 }
-.projects a::before {
+.experience a::before {
   content: "";
   position: absolute;
   z-index: -1;
@@ -337,8 +354,8 @@ h2 {
   opacity: 0;
   transition: opacity .2s;
 }
-.projects a:is(:hover,:focus-visible)::before { opacity: 1; }
-.projects a:is(:hover,:focus-visible) svg { transform: translate(.12em,-.15em); }
+.experience a:is(:hover,:focus-visible)::before { opacity: 1; }
+.experience a:is(:hover,:focus-visible) svg { transform: translate(.12em,-.15em); }
 footer { background: var(--ink); color: var(--paper); }
 footer .wrap { min-height: clamp(7rem,10vw,11rem); }
 footer a:last-child { margin-left: auto; color: var(--gold); }
@@ -352,8 +369,7 @@ footer a:last-child { margin-left: auto; color: var(--gold); }
   .job { top: 34.4cqw; }
   .place { top: 51.7cqw; font-size: 2.4cqw; }
   .jump { top: 42.8cqw; }
-  .projects a { grid-template-columns: 32% 1fr 8%; }
-  .projects h3 { padding-right: .5em; }
+  .experience a { grid-template-columns: 32% 1fr 8%; }
 }
 @media (max-width: 680px) {
   .poster { aspect-ratio: 100 / 154; }
@@ -399,11 +415,13 @@ footer a:last-child { margin-left: auto; color: var(--gold); }
   .about { display: block; padding-block: 3.5rem 4rem; }
   .about h2 { margin-bottom: 2.1rem; }
   .about p:first-child { font-size: clamp(1.42rem,5.5vw,1.9rem); }
-  .projects a { grid-template-columns: 1fr 2rem; row-gap: .75rem; }
-  .projects h3 { font-size: clamp(1.75rem,7vw,2.3rem); }
-  .projects p { grid-row: 2; grid-column: 1 / -1; }
-  .projects svg { grid-column: 2; grid-row: 1; }
-  .projects a::before { inset: -.5em -4%; }
+  .experience a { grid-template-columns: 1fr 2rem; row-gap: 1rem; }
+  .position { padding-right: 0; }
+  .role-info { margin-top: .25em; }
+  .experience h3 { font-size: clamp(1.75rem,7vw,2.3rem); }
+  .contribution { grid-row: 2; grid-column: 1 / -1; }
+  .experience svg { grid-column: 2; grid-row: 1; }
+  .experience a::before { inset: -.5em -4%; }
   footer .wrap { gap: 4.5vw; font-size: clamp(.9rem,3.85vw,1.2rem); }
 }
 @media (prefers-reduced-motion: reduce) {
