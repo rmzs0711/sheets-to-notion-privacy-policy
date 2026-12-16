@@ -121,10 +121,10 @@ h1, .job, .place { line-height: 1; }
 }
 .portrait {
   position: absolute;
-  width: 46cqw;
+  width: 58.8cqw;
   height: auto;
-  top: 19.3cqw;
-  left: 25.8cqw;
+  top: 18.8cqw;
+  left: 7.35cqw;
   filter: drop-shadow(.28cqw .58cqw .55cqw #37210055);
 }
 .strip {
@@ -161,11 +161,11 @@ h1, .job, .place { line-height: 1; }
   position: absolute;
   z-index: 1;
   top: 32.4cqw;
-  left: 4.3cqw;
+  left: 3.7cqw;
   transform: rotate(-5deg);
 }
 .role {
-  font-size: 3.89cqw;
+  font-size: 3.76cqw;
   letter-spacing: -.012em;
 }
 .company {
@@ -181,17 +181,41 @@ h1, .job, .place { line-height: 1; }
   background: var(--ink);
   mask-image: url("assets/scrap.webp");
 }
+.company::after {
+  content: "";
+  position: absolute;
+  z-index: -2;
+  inset: 0 -.04em -.055em -.02em;
+  background: var(--paper);
+  mask: url("assets/scrap.webp") center / 100% 100%;
+}
 .place {
   position: absolute;
-  top: 49.7cqw;
-  left: 7.2cqw;
+  top: 49cqw;
+  left: 5.9cqw;
   display: flex;
   align-items: center;
   gap: .32em;
   font-weight: 800;
   font-size: 2.05cqw;
   letter-spacing: -.03em;
-  transform: rotate(-2deg);
+  transform: rotate(3deg);
+}
+@media (min-width: 681px) {
+  .place {
+    isolation: isolate;
+    filter: drop-shadow(.13cqw .42cqw .32cqw #4320004a);
+    padding: .46em .85em;
+  }
+  .place::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--sheet);
+    mask: url("assets/strip.webp") center / 100% 100% no-repeat;
+    transform: scaleX(-1);
+  }
 }
 .place svg { width: .95em; height: 1.18em; }
 
@@ -324,7 +348,7 @@ footer a:last-child { margin-left: auto; color: var(--gold); }
   .poster { aspect-ratio: 100 / 62; }
   .first { top: 5.6cqw; }
   .last { top: 25.45cqw; }
-  .portrait { top: 21.3cqw; }
+  .portrait { top: 20.8cqw; }
   .job { top: 34.4cqw; }
   .place { top: 51.7cqw; font-size: 2.4cqw; }
   .jump { top: 42.8cqw; }
@@ -339,12 +363,12 @@ footer a:last-child { margin-left: auto; color: var(--gold); }
   .mark { font-size: 4.9cqw; }
   .first { top: 19cqw; transform: scaleY(1.35); font-size: 26.3cqw; }
   .last { top: 44cqw; right: 4cqw; font-size: 6.5cqw; transform: rotate(-4deg); }
-  .portrait { width: 89.5cqw; top: 60cqw; left: 9.5cqw; }
-  .job { left: 4cqw; top: 113.5cqw; transform: rotate(-6deg); }
+  .portrait { width: 126cqw; top: 59.5cqw; left: -31.5cqw; }
+  .job { left: 4cqw; top: 115.2cqw; transform: rotate(-6deg); }
   .role { font-size: 7.05cqw; }
   .company { font-size: 6.36cqw; }
   .place {
-    top: 74cqw;
+    top: 68cqw;
     left: 6cqw;
     font-size: 4.45cqw;
     width: 22cqw;
@@ -389,6 +413,6 @@ footer a:last-child { margin-left: auto; color: var(--gold); }
 
 @media (forced-colors: active) {
   .first, .strip, .jump { color: CanvasText; background: Canvas; }
-  .strip::before, .jump::before { display: none; }
+  .strip::before, .company::after, .jump::before { display: none; }
   .jump { color: LinkText; text-decoration: underline; }
 }
