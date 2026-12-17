@@ -3,215 +3,126 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#fcfcfb">
+  <meta name="theme-color" content="#ffda00">
   <title>Ramazan Dzhekshembaev — Software Engineer at JetBrains</title>
-  <meta name="description" content="Ramazan Dzhekshembaev, software engineer in Munich. Engineering notes on agent orchestration in JetBrains Air, distributed code analysis in Fleet and language servers.">
+  <meta name="description" content="I’m Ramazan, a software engineer in Munich. I build coding agents at JetBrains. Here’s my work on Air, Fleet, VibeLearn and IdeaLS.">
   <link rel="canonical" href="https://rmzs0711.dev/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Ramazan Dzhekshembaev — Software Engineer at JetBrains">
-  <meta property="og:description" content="How I build developer tools, from code analysis in JetBrains Fleet to coordinating coding agents in Air.">
+  <meta property="og:title" content="Ramazan Dzhekshembaev">
+  <meta property="og:description" content="Software engineer at JetBrains in Munich. Projects, from code editors to coding agents.">
   <meta property="og:url" content="https://rmzs0711.dev/">
-  <meta property="og:image" content="https://rmzs0711.dev/assets/profile.jpg">
+  <meta property="og:image" content="https://rmzs0711.dev/assets/poster.jpg?v=2">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Ramazan Dzhekshembaev, software engineer at JetBrains in Munich">
+  <meta property="og:image:alt" content="Ramazan Dzhekshembaev wearing yellow sunglasses on a yellow paper poster">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="assets/favicon.svg?v=3" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=6">
-  <script src="portfolio.js?v=3" defer></script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/ramazan.webp?v=2" as="image">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body id="top">
-  <a href="#experience" class="skip">Skip to experience</a>
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <symbol id="out" viewBox="0 0 16 16">
-      <path d="M3 13 13 3M4 3h9v9" fill="none" stroke="currentColor" stroke-width="1.65"/>
+    <symbol id="out" viewBox="0 0 24 24">
+      <path d="M4 20 20 4M5 4h15v15" fill="none" stroke="currentColor" stroke-width="2.8"/>
     </symbol>
-    <symbol id="chevron" viewBox="0 0 24 24">
-      <path d="m5 9 7 7 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-    </symbol>
-    <symbol id="arrow" viewBox="0 0 24 24">
-      <path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.65"/>
+    <symbol id="up" viewBox="0 0 24 24">
+      <path d="M12 23V2M2 12 12 2l10 10" fill="none" stroke="currentColor" stroke-width="2.8"/>
     </symbol>
   </svg>
+  <a href="#about" class="skip">Skip to introduction</a>
   <main>
-    <header class="profile layout" id="about">
-      <img class="portrait" src="assets/portrait.webp" alt="Ramazan Dzhekshembaev" width="760" height="760" fetchpriority="high">
-      <div class="identity">
-        <h1>Ramazan Dzhekshembaev</h1>
-        <p class="role">Software engineer at JetBrains <span>Munich, Germany</span></p>
+    <div class="cover">
+      <div class="poster">
+        <header>
+          <a href="#top" class="mark">rmzs0711.dev</a>
+          <nav aria-label="Main">
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="https://github.com/rmzs0711">GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
+            <a href="https://www.linkedin.com/in/ramazan-dzhekshembaev/">LinkedIn <svg aria-hidden="true"><use href="#out"/></svg></a>
+          </nav>
+        </header>
+        <h1>
+          <span class="first">Ramazan</span>
+          <span class="last strip">Dzhekshembaev</span>
+        </h1>
+        <img class="portrait" src="assets/ramazan.webp?v=2" width="1680" height="1326"
+             alt="Ramazan smiling and pointing to his yellow sunglasses" fetchpriority="high">
+        <p class="job">
+          <span class="role strip">Software engineer</span>
+          <span class="company strip">at JetBrains</span>
+        </p>
+        <p class="place">
+          <svg viewBox="0 0 32 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.6">
+            <path d="M29.5 15.1c0 9.1-13.4 22.1-13.4 22.1S2.4 24.2 2.4 15.1A13.4 13.4 0 0 1 16 2 13.1 13.1 0 0 1 29.5 15.1Z"/>
+            <circle cx="16" cy="15" r="4.7"/>
+          </svg>
+          Munich, Germany
+        </p>
+        <a class="jump" href="#projects">
+          My projects
+          <svg class="loop" viewBox="0 0 360 116" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M320 27C266 2 143-2 69 18 23 30-5 48 7 71c12 23 84 38 149 39 94 3 198-14 196-55C350 19 246 0 134 10 53 16 11 39 8 59" pathLength="1"/>
+            <path d="M328 36C285 15 176 6 104 15 31 24-4 49 10 72c17 30 136 49 243 29 63-12 113-36 77-59" pathLength="1"/>
+          </svg>
+          <svg class="swoop" viewBox="0 0 96 108" fill="none" aria-hidden="true">
+            <path d="M12 5C72 11 95 51 60 98M52 65l5 36c5-2 24-16 32-24" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
       </div>
-      <div class="bio">
-        <p>I build systems that let developers run coding agents in parallel and manage them from their IDE or phone. Previously, I worked on code analysis and remote development in Fleet.</p>
-        <div class="profiles">
-          <a href="https://github.com/rmzs0711">GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
-          <a href="https://www.linkedin.com/in/ramazan-dzhekshembaev/">LinkedIn <svg aria-hidden="true"><use href="#out"/></svg></a>
+    </div>
+
+    <div class="paper">
+      <section id="about" class="about wrap" aria-labelledby="intro">
+        <h2 id="intro">About me</h2>
+        <div>
+          <p>I used to help people jump from a function call to its definition. Now I build coding agents that have to make that jump themselves.</p>
+          <p>I work on Air at JetBrains in Munich. I’ve also built agents that design graphics and animate videos. I studied computer science in St. Petersburg and Bremen, and I speak English, Russian and Kyrgyz.</p>
         </div>
-      </div>
-    </header>
+      </section>
 
-    <section class="experience layout" id="experience" aria-labelledby="projects">
-      <div class="index">
-        <h2 id="projects">Experience</h2>
-        <nav aria-label="Experience">
-          <a href="#air"><span>JetBrains </span>Air</a>
-          <a href="#vibelearn">VibeLearn</a>
-          <a href="#fleet"><span>JetBrains </span>Fleet</a>
-          <a href="#ideals">IdeaLS</a>
-        </nav>
-      </div>
-      <div class="entries">
-        <details id="air" open>
-          <summary aria-labelledby="air-name" aria-describedby="air-role air-intro">
-            <h3>
-              <span id="air-name">JetBrains Air</span>
-              <span class="meta" id="air-role">Software Engineer <span>2024–present</span></span>
-              <svg aria-hidden="true"><use href="#chevron"/></svg>
-            </h3>
-            <span class="intro" id="air-intro">I designed the system that coordinates coding agents across Air Teams and Air mobile. I integrated agents through the Agent Client Protocol (ACP) so Air could manage their sessions through a common interface.</span>
-          </summary>
-          <div class="article">
-            <h4>Coordinating approvals across devices</h4>
-            <p>Several agents can be waiting for input at the same time. When a developer approves a command from their phone, the decision has to reach the right pending request, even if the IDE is displaying a different session.</p>
-            <figure class="sequence">
-              <div class="diagram" role="img" aria-label="A local coding agent requests permission from Air in the IDE. The IDE forwards the request through an encrypted relay to Air mobile. The decision travels back to the IDE, which answers the agent’s original ACP request.">
-                <div class="actors">
-                  <span>Local agent</span><span>Air in the IDE</span><span>Air mobile</span>
-                </div>
-                <div class="messages">
-                  <div class="message"><span>Request permission</span></div>
-                  <div class="message second"><span>Forward request</span></div>
-                  <div class="message second return"><span>Approve or deny</span></div>
-                  <div class="message return"><span>Resolve request</span></div>
-                </div>
-                <div class="channels"><span>ACP</span><span>Encrypted relay</span></div>
-              </div>
-              <figcaption>Permission flow for a local agent. The IDE and phone both connect out to the relay.</figcaption>
-            </figure>
-            <p>ACP distinguishes progress events from requests that block execution. Air can display a <code>session/update</code> notification on both devices. A <code>session/request_permission</code> call needs exactly one response. An approval on the phone resolves the pending request in the IDE.</p>
-            <p>Keeping execution in the IDE leaves the repository and credentials on the host. The phone receives messages and diffs over an end-to-end encrypted connection. If the host sleeps, the phone can display earlier messages, but the agent has to wait for the IDE to reconnect.</p>
-            <h4>Running agents independently of a workstation</h4>
-            <p>Automated code review has a different constraint. A pull request can arrive when nobody has the project open. I built a Kubernetes-based platform for running custom agents in the cloud and automated reviews of agent-generated changes. In the pull requests we tracked, the rate of repeated mistakes fell from 29% to 8%.</p>
-            <div class="references">
-              <a href="https://blog.jetbrains.com/air/2026/12/air-mobile-app/">Remote control architecture</a>
-              <a href="https://agentclientprotocol.com/protocol/v1/prompt-turn">ACP prompt lifecycle</a>
-              <a href="https://blog.jetbrains.com/air/2026/10/cloud-agent-sandboxing/">Cloud execution model</a>
-              <a href="https://www.youtube.com/watch?v=cnQa6NJA3q0">Mobile walkthrough</a>
-              <a href="https://www.youtube.com/watch?v=ynH76SA5yE0">Air Teams demo</a>
-              <a href="https://x.com/getsome_air/status/2127728550975512716">Launch on X</a>
-            </div>
-          </div>
-        </details>
-
-        <details id="vibelearn">
-          <summary aria-labelledby="vibe-name" aria-describedby="vibe-role vibe-intro">
-            <h3>
-              <span id="vibe-name">VibeLearn</span>
-              <span class="meta" id="vibe-role">Education startup <span>2025</span></span>
-              <svg aria-hidden="true"><use href="#chevron"/></svg>
-            </h3>
-            <span class="intro" id="vibe-intro">I built VibeLearn’s first prototype as a Telegram bot. It guided beginners through creating a web page with a language model.</span>
-          </summary>
-          <div class="article">
-            <h4>Choosing HTML as the output format</h4>
-            <p>I wanted someone taking a first programming lesson to see a result before they had to install an editor, choose a framework or configure a development server. For the first web lessons, the model generated HTML that the learner could open directly in a browser.</p>
-            <figure class="pipeline">
-              <div class="diagram flow">
-                <div><strong>Telegram bot</strong><span>Lesson and prompt</span></div>
-                <svg aria-hidden="true"><use href="#arrow"/></svg>
-                <div><strong>Language model</strong><span>Generate HTML</span></div>
-                <svg aria-hidden="true"><use href="#arrow"/></svg>
-                <div><strong>Browser</strong><span>Render the file</span></div>
-              </div>
-              <figcaption>Chat handled the lesson. The learner’s browser ran the generated page.</figcaption>
-            </figure>
-            <p>That choice kept the output inspectable. A learner could compare the markup with the rendered page and change one element at a time. It also limited what the exercise could cover. A standalone file works well for a page or client-side interaction. Shared data and server-side logic require a different setup.</p>
-            <p>JetBrains’ Innovation Hub supported the project. Under its original name, VibeCode, it placed in the top 10 of 100 entries in Kyrgyzstan’s Dive into Silicon Valley competition. I then pitched it to investors in San Francisco.</p>
-            <div class="references">
-              <a href="https://www.linkedin.com/posts/htpkyrgyzstan_diveintosiliconvalley-htp-tech-ugcPost-7305869893537525760-sp5C/">High-Tech Park’s competition results</a>
-            </div>
-          </div>
-        </details>
-
-        <details id="fleet">
-          <summary aria-labelledby="fleet-name" aria-describedby="fleet-role fleet-intro">
-            <h3>
-              <span id="fleet-name">JetBrains Fleet</span>
-              <span class="meta" id="fleet-role">Software Engineer <span>2023–2024</span></span>
-              <svg aria-hidden="true"><use href="#chevron"/></svg>
-            </h3>
-            <span class="intro" id="fleet-intro">I designed Fleet’s IntelliJ-based code analysis backend for 15 languages and worked on keeping the editor, remote workspace and analysis engine in sync.</span>
-          </summary>
-          <div class="article">
-            <h4>When is a code change visible to Gradle?</h4>
-            <p>A quick fix could update a build file in memory and immediately trigger a Gradle sync. The editor would show the latest change, but Gradle read the file from disk. If the save was still pending, Gradle saw the previous version.</p>
-            <figure class="sequence">
-              <div class="diagram" role="img" aria-label="The backend reports which files changed. Fleet saves the files, then the delayed task can start Gradle, which reads the updated files from disk.">
-                <div class="actors"><span>IDE backend</span><span>Fleet editor</span><span>Gradle</span></div>
-                <div class="messages">
-                  <div class="message"><span>Files to save</span></div>
-                  <div class="checkpoint">Save to disk</div>
-                  <div class="message return"><span>Save complete</span></div>
-                  <div class="message across"><span>Start project sync</span></div>
-                </div>
-              </div>
-              <figcaption>The save must finish before an external process can depend on the edit.</figcaption>
-            </figure>
-            <p>I changed the post-fix API to accept the files a task needs on disk. Fleet could then ask the frontend to save those files before running the deferred action. A task that only works in memory can pass an empty list and avoid the extra I/O.</p>
-            <h4>Backend performance</h4>
-            <p>Across my work on indexing and request handling, I halved backend memory use and reduced the share of requests taking over 200&nbsp;ms from 30% to 10%.</p>
-            <p>I also tested a narrower alternative to full semantic analysis for Python navigation. A gradient-boosted tree located definitions in under 20&nbsp;ms with 95.8% accuracy on previously unseen projects. That result applies to navigation alone. Refactoring still needs a precise model of the code.</p>
-            <div class="references">
-              <a href="https://github.com/JetBrains/intellij-community/commit/da26d8551d8506f14854879d6523b5d605f73998">My change to the post-fix API</a>
-              <a href="https://blog.jetbrains.com/fleet/2022/01/fleet-below-deck-part-i-architecture-overview/">Fleet architecture</a>
-              <a href="https://blog.jetbrains.com/fleet/2022/08/fleet-below-deck-part-v-the-story-of-code-completion/">Distributed completion</a>
-              <a href="https://x.com/JetBrains_Fleet/status/1826157777137357172">Smart Mode on X</a>
-            </div>
-          </div>
-        </details>
-
-        <details id="ideals">
-          <summary aria-labelledby="ideals-name" aria-describedby="ideals-role ideals-intro">
-            <h3>
-              <span id="ideals-name">IdeaLS</span>
-              <span class="meta" id="ideals-role">Software Engineering Intern <span>2022</span></span>
-              <svg aria-hidden="true"><use href="#chevron"/></svg>
-            </h3>
-            <span class="intro" id="ideals-intro">At Huawei Research Institute, I implemented code completion and signature help for IdeaLS. This open-source plugin exposes IntelliJ IDEA’s language features to VS Code through the Language Server Protocol (LSP).</span>
-          </summary>
-          <div class="article">
-            <h4>From insertion handlers to LSP edits</h4>
-            <p>Completing a symbol in IntelliJ can insert an import, move the caret and start a live template. An LSP client expects a description of the changes it should apply. Returning the suggestion’s label would lose all of those effects.</p>
-            <figure class="sequence">
-              <div class="diagram" role="img" aria-label="VS Code requests completion candidates. IdeaLS returns a list. When VS Code asks to resolve a candidate, IdeaLS runs the IntelliJ insertion handler on a document copy and converts the result into LSP edits.">
-                <div class="actors"><span>VS Code</span><span>IdeaLS</span><span>IntelliJ IDEA</span></div>
-                <div class="messages">
-                  <div class="message"><span>Resolve candidate</span></div>
-                  <div class="message second"><span>Insert on a copy</span></div>
-                  <div class="message second return"><span>Text and template</span></div>
-                  <div class="message return"><span>LSP edits</span></div>
-                </div>
-              </div>
-              <figcaption>Resolution of one completion item. The original document stays untouched while the server computes the edits.</figcaption>
-            </figure>
-            <p>I ran IntelliJ’s insertion handler on a copy of the document and compared the result with the original. That let me reuse the language-specific behavior in IntelliJ while returning a primary edit and any additional changes, such as imports, to VS Code.</p>
-            <p>Live templates added a constraint. Several text ranges can refer to the same variable. I gave those ranges the same LSP placeholder number and rewrote them from the end of the document backwards. That way, a longer replacement couldn’t shift the offsets of ranges I still had to process.</p>
-            <p>I delivered the prototype in three months and secured funding for further development.</p>
-            <div class="references">
-              <a href="https://github.com/SuduIDE/ideals/pull/1">Initial completion implementation</a>
-              <a href="https://github.com/SuduIDE/ideals/pull/64/files">Template translation and tests</a>
-              <a href="https://github.com/SuduIDE/ideals/pull/53">Signature help</a>
-              <a href="https://github.com/SuduIDE/ideals">IdeaLS repository</a>
-            </div>
-          </div>
-        </details>
-      </div>
-    </section>
+      <section id="projects" class="projects wrap" aria-labelledby="work">
+        <h2 id="experience"><span id="work">Projects</span></h2>
+        <ul>
+          <li id="air">
+            <a href="https://www.jetbrains.com/air/">
+              <h3>JetBrains Air</h3>
+              <p>I work on how coding agents read a project, use tools and run tasks in parallel. I also built parts of the system that lets you steer them from your phone.</p>
+              <svg aria-hidden="true"><use href="#out"/></svg>
+            </a>
+          </li>
+          <li id="vibelearn">
+            <a href="https://www.linkedin.com/posts/htpkyrgyzstan_diveintosiliconvalley-htp-tech-ugcPost-7305869893537525760-sp5C/">
+              <h3>VibeLearn</h3>
+              <p>I built VibeLearn to teach people how to code with AI agents. Under its original name, VibeCode, it placed in the top 10 at a Kyrgyz startup competition. I pitched it in San Francisco.</p>
+              <svg aria-hidden="true"><use href="#out"/></svg>
+            </a>
+          </li>
+          <li id="fleet">
+            <a href="https://www.jetbrains.com/fleet/">
+              <h3>JetBrains Fleet</h3>
+              <p>I worked on Fleet’s code analysis engine for 15 languages. My job was to keep typing and navigation fast, even in 500 GB repositories.</p>
+              <svg aria-hidden="true"><use href="#out"/></svg>
+            </a>
+          </li>
+          <li id="ideals">
+            <a href="https://github.com/SuduIDE/ideals">
+              <h3>IdeaLS</h3>
+              <p>During my internship at Huawei, I turned IntelliJ IDEA into a language server so people could use its code completion and refactoring tools in editors like Neovim and VS Code.</p>
+              <svg aria-hidden="true"><use href="#out"/></svg>
+            </a>
+          </li>
+        </ul>
+      </section>
+    </div>
   </main>
-  <footer class="layout">
-    <a href="#top">Back to top <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-    <p>I studied computer science in St. Petersburg and Bremen. I speak English, Russian and Kyrgyz.</p>
+  <footer>
+    <div class="wrap">
+      <a href="https://github.com/rmzs0711">GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
+      <a href="https://www.linkedin.com/in/ramazan-dzhekshembaev/">LinkedIn <svg aria-hidden="true"><use href="#out"/></svg></a>
+      <a href="#top">Back to top <svg aria-hidden="true"><use href="#up"/></svg></a>
+    </div>
   </footer>
 </body>
 </html>
