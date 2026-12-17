@@ -271,7 +271,7 @@ h1, .job, .place { line-height: 1; }
   background: url("assets/tear.webp") center / 100% 100%;
 }
 .wrap { width: min(89%, 1500px); margin-inline: auto; }
-section, #projects, .history li { scroll-margin-top: 2rem; }
+section, #projects, .history ol > li { scroll-margin-top: 2rem; }
 .about {
   padding-block: clamp(4rem,7vw,8rem) clamp(5rem,8vw,9rem);
   text-align: center;
@@ -305,8 +305,8 @@ h2 {
 .about p + p { margin-top: 1em; max-width: 61ch; }
 .history { padding-bottom: clamp(4rem,7vw,8rem); }
 .history ol { padding: 0; margin: clamp(2rem,3vw,3rem) 0 0; list-style: none; }
-.history li { border-top: 2px solid; }
-.history li:last-child { border-bottom: 2px solid; }
+.history ol > li { border-top: 2px solid; }
+.history ol > li:last-child { border-bottom: 2px solid; }
 .history a {
   position: relative;
   display: grid;
@@ -363,6 +363,20 @@ h2 {
   grid-column: 1 / -1;
   max-width: 65ch;
   margin-top: .45em;
+}
+.editors {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(4, max-content);
+  gap: .25em 2em;
+  margin: .35em 0 0;
+  padding-left: 1.15em;
+  font-size: clamp(1rem,1.24vw,1.3rem);
+  font-weight: 650;
+  list-style: disc;
+}
+@media (max-width: 36rem) {
+  .editors { grid-template-columns: repeat(2, max-content); }
 }
 .history a::before {
   content: "";
