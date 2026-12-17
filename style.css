@@ -26,7 +26,7 @@
   scrollbar-color: var(--ink) var(--gold);
 }
 * { box-sizing: border-box; }
-body, h1, h2, h3, p, ul { margin: 0; }
+body, h1, h2, h3, p { margin: 0; }
 body {
   background: var(--sheet);
   color: var(--ink);
@@ -271,11 +271,10 @@ h1, .job, .place { line-height: 1; }
   background: url("assets/tear.webp") center / 100% 100%;
 }
 .wrap { width: min(89%, 1500px); margin-inline: auto; }
-section { scroll-margin-top: 2rem; }
+section, #projects, .history li { scroll-margin-top: 2rem; }
 .about {
-  display: grid;
-  grid-template-columns: 32% 1fr;
   padding-block: clamp(4rem,7vw,8rem) clamp(5rem,8vw,9rem);
+  text-align: center;
 }
 h2 {
   position: relative;
@@ -285,49 +284,65 @@ h2 {
   line-height: 1.04;
   letter-spacing: -.018em;
 }
-.about h2 { transform: rotate(-3deg); }
+.about h2 { margin: 0 auto .62em; transform: rotate(-3deg); }
 .about h2::after { top: 106%; height: .2em; }
-.about p:first-child {
-  max-width: 36ch;
+.about p {
+  margin-inline: auto;
   text-wrap: balance;
+}
+.about .lead {
+  max-width: 38ch;
   font-weight: 750;
-  font-size: clamp(1.6rem,2.5vw,2.8rem);
+  font-size: clamp(1.5rem,2.5vw,2.8rem);
   line-height: 1.18;
   letter-spacing: -.036em;
 }
-.about p + p, .projects p {
-  font-size: clamp(1.08rem,1.45vw,1.5rem);
+.about p + p, .history p {
+  font-size: clamp(1.08rem,1.42vw,1.5rem);
   line-height: 1.46;
   letter-spacing: -.012em;
-  max-width: 59ch;
-  text-wrap: pretty;
 }
-.about p + p { margin-top: 1.15em; }
-.projects { padding-bottom: clamp(4rem,7vw,8rem); }
-.projects ul { padding: 0; margin-top: clamp(1.5rem,3vw,3rem); list-style: none; }
-.projects li { border-top: 2px solid; }
-.projects li:last-child { border-bottom: 2px solid; }
-.projects a {
+.about p + p { margin-top: 1em; max-width: 61ch; }
+.history { padding-bottom: clamp(4rem,7vw,8rem); }
+.history ol { padding: 0; margin: clamp(2rem,3vw,3rem) 0 0; list-style: none; }
+.history li { border-top: 2px solid; }
+.history li:last-child { border-bottom: 2px solid; }
+.history a {
   position: relative;
   display: grid;
-  grid-template-columns: 32% 1fr 10%;
-  align-items: center;
-  padding-block: clamp(1.5rem,3.3vw,3.75rem);
+  grid-template-columns: 18% 28% 1fr 3.2%;
+  column-gap: 2.5%;
+  align-items: start;
+  padding-block: clamp(1.75rem,2.8vw,3.25rem);
   isolation: isolate;
 }
-.projects h3 {
-  font-size: clamp(1.7rem,3.15vw,3.7rem);
-  font-weight: 870;
-  line-height: 1.1;
-  letter-spacing: -.04em;
+.dates, .position span {
+  display: block;
+  font-size: clamp(1rem,1.24vw,1.3rem);
+  font-weight: 650;
+  line-height: 1.35;
+  letter-spacing: -.01em;
 }
-.projects svg {
+.dates {
+  margin-top: .26em;
+  font-variant-numeric: tabular-nums;
+}
+.position span { margin-top: .32em; }
+.history h3 {
+  font-size: clamp(1.6rem,2.32vw,2.65rem);
+  font-weight: 870;
+  line-height: 1.08;
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+.history p { text-wrap: pretty; }
+.history svg {
   justify-self: end;
-  width: clamp(1.75rem,3.1vw,3.5rem);
+  width: clamp(1.6rem,2.45vw,2.75rem);
   aspect-ratio: 1;
   transition: transform .25s var(--ease);
 }
-.projects a::before {
+.history a::before {
   content: "";
   position: absolute;
   z-index: -1;
@@ -337,12 +352,23 @@ h2 {
   opacity: 0;
   transition: opacity .2s;
 }
-.projects a:is(:hover,:focus-visible)::before { opacity: 1; }
-.projects a:is(:hover,:focus-visible) svg { transform: translate(.12em,-.15em); }
+.history a:is(:hover,:focus-visible)::before { opacity: 1; }
+.history a:is(:hover,:focus-visible) svg { transform: translate(.12em,-.15em); }
 footer { background: var(--ink); color: var(--paper); }
 footer .wrap { min-height: clamp(7rem,10vw,11rem); }
 footer a:last-child { margin-left: auto; color: var(--gold); }
 
+@media (max-width: 1040px) {
+  .history a {
+    grid-template-columns: 34% 1fr 2rem;
+    row-gap: .55rem;
+    grid-template-rows: auto 1fr;
+  }
+  .dates { margin-top: 0; }
+  .position { grid-column: 1; grid-row: 2; }
+  .history p { grid-column: 2; grid-row: 1 / 3; }
+  .history svg { grid-column: 3; grid-row: 1; }
+}
 @media (max-width: 900px) {
   header { height: 8.8cqw; }
   .poster { aspect-ratio: 100 / 62; }
@@ -352,14 +378,12 @@ footer a:last-child { margin-left: auto; color: var(--gold); }
   .job { top: 34.4cqw; }
   .place { top: 51.7cqw; font-size: 2.4cqw; }
   .jump { top: 42.8cqw; }
-  .projects a { grid-template-columns: 32% 1fr 8%; }
-  .projects h3 { padding-right: .5em; }
 }
 @media (max-width: 680px) {
   .poster { aspect-ratio: 100 / 154; }
   header { height: 17cqw; padding-inline: 5cqw; }
   nav { gap: 4.8cqw; font-size: clamp(.95rem,4cqw,1.25rem); }
-  nav a:nth-child(-n+2) { display: none; }
+  nav a[href^="#"] { display: none; }
   .mark { font-size: 4.9cqw; }
   .first { top: 19cqw; transform: scaleY(1.35); font-size: 26.3cqw; }
   .last { top: 44cqw; right: 4cqw; font-size: 6.5cqw; transform: rotate(-4deg); }
@@ -396,14 +420,17 @@ footer a:last-child { margin-left: auto; color: var(--gold); }
   .loop { stroke-width: 9; }
   .swoop { display: none; }
   .wrap { width: 88%; }
-  .about { display: block; padding-block: 3.5rem 4rem; }
+  .about { padding-block: 3.5rem 4.5rem; }
   .about h2 { margin-bottom: 2.1rem; }
-  .about p:first-child { font-size: clamp(1.42rem,5.5vw,1.9rem); }
-  .projects a { grid-template-columns: 1fr 2rem; row-gap: .75rem; }
-  .projects h3 { font-size: clamp(1.75rem,7vw,2.3rem); }
-  .projects p { grid-row: 2; grid-column: 1 / -1; }
-  .projects svg { grid-column: 2; grid-row: 1; }
-  .projects a::before { inset: -.5em -4%; }
+  .about .lead { font-size: clamp(1.42rem,5.5vw,1.9rem); }
+  .about p + p { text-wrap: pretty; }
+  .history a { grid-template-columns: 1fr 2rem; grid-template-rows: auto auto auto; }
+  .position { grid-column: 1 / -1; }
+  .position span { margin-top: .2em; }
+  .history h3 { font-size: clamp(1.75rem,7vw,2.3rem); }
+  .history p { grid-column: 1 / -1; grid-row: 3; margin-top: .35rem; }
+  .history svg { grid-column: 2; }
+  .history a::before { inset: -.5em -4%; }
   footer .wrap { gap: 4.5vw; font-size: clamp(.9rem,3.85vw,1.2rem); }
 }
 @media (prefers-reduced-motion: reduce) {
